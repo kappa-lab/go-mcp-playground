@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "go-mcp-playground": {
+      "type": "stdio",
+      "command": "go",
+      "args": ["run", "cmd/server/main.go"],
+      "env": {}
+    }
+  }
+}
